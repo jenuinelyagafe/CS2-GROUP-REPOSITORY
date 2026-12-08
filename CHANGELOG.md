@@ -1,6 +1,10 @@
 # CHANGELOG
 
 This file lists all the updates made to our Amazing Business Computing (ABC) project.
+---
+## Version v1.1.3 - December 8, 2026
+- Updated file names and properly named
+- Removed excess file that was meant to be deleted
 
 ---
 ## Version v1.1.2 - November 25, 2026
