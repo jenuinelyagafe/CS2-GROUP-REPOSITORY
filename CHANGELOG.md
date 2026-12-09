@@ -2,6 +2,12 @@
 
 This file lists all the updates made to our Amazing Business Computing (ABC) project.
 ---
+## Version v1.1.4 - December 9, 2026
+- Updated flowchart to include a Breakeven feature
+- Fixed flowchart issues
+- Added that the item_price must be greater than 0
+- Updated that budget_amount and sales_amount >= 0
+---
 ## Version v1.1.3 - December 8, 2026
 - Updated file names and properly named
 - Removed excess file that was meant to be deleted
