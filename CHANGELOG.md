@@ -1,16 +1,22 @@
 # CHANGELOG
 
-This file lists all the updates made to our Amazing Business Computing (ABC) project.
+This file lists all the updates made to our PisoWise: Smart Profit, Loss, and Inventory Tracker for Small Businesses, formerly known as Amazing Business Computing (ABC) project.
+---
+## Version v1.2.0 - December 11,2026
+- Renamed the project from Amazing Business Computing (ABC) to PisoWise: Smart Profit, Loss, and Inventory Tracker for Small Businesses
+- Updated project proposal based on the feedback and suggested
+- Updated flowchart.
+- Addition of a reference page for the sources used.
 ---
 ## Version v1.1.4 - December 9, 2026
-- Updated flowchart to include a Breakeven feature
-- Fixed flowchart issues
-- Added that the item_price must be greater than 0
-- Updated that budget_amount and sales_amount >= 0
+- Updated flowchart to include a Breakeven feature.
+- Fixed flowchart issues.
+- Added that the item_price must be greater than 0 .
+- Updated that budget_amount and sales_amount >= 0 .
 ---
 ## Version v1.1.3 - December 8, 2026
-- Updated file names and properly named
-- Removed excess file that was meant to be deleted
+- Updated file names and properly named.
+- Removed excess file that was meant to be deleted.
 
 ---
 ## Version v1.1.2 - November 25, 2026
